@@ -1,4 +1,5 @@
 # DDRS – Kiosk Website Design
+# Document Deposit and Retrieval System with Web-Based Notification
 
 ![HTML](https://img.shields.io/badge/HTML-100%25-orange?style=for-the-badge&logo=html5&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/Deployed-GitHub%20Pages-brightgreen?style=for-the-badge&logo=github)
